@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS (Animate On Scroll) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+   <section id="home">
+     <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- LOGO PLACEHOLDER: replace images/logo.png -->
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="MHR Logo" class="logo">
+        <div class="brand-text">
+          <h1>MHR Chemistry Academy</h1>
+          <small>HSC • Coaching • Online Courses</small>
+        </div>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="" class="active">Home</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Courses</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" data-aos="fade-up">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h2>Hello, I'm <span>Mazedul Hasan Rahul</span></h2>
+          <p class="lead">I teach HSC Chemistry & Biology with clear explanations, exam tips, and practical problem-solving techniques. Join to boost your grades.</p>
+          <div class="hero-cta">
+            <a href="courses.html" class="btn">Explore Courses</a>
+            <a href="contact.html" class="btn btn-outline">Book a Class</a>
+          </div>
+
+          <ul class="highlights" data-aos="fade-up" data-aos-delay="120">
+            <li><i class="fa-solid fa-chalkboard-user"></i> Live & Recorded Classes</li>
+            <li><i class="fa-solid fa-flask"></i> Focus on Organic Chemistry</li>
+            <li><i class="fa-solid fa-file-lines"></i> Notes & Mock Tests</li>
+          </ul>
+        </div>
+
+        <aside class="hero-photo" data-aos="zoom-in">
+          <!-- MY PHOTO PLACEHOLDER: replace images/my-photo.jpg -->
+          <img src="images/my-photo.jpg" alt="MHR - Mazedul Hasan Rahul">
+          <div class="photo-caption">Mazedul Hasan Rahul — HSC Tutor</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features container" data-aos="fade-up" data-aos-delay="100">
+      <h3>Why Choose MHR Academy?</h3>
+      <div class="feature-grid">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="140">
+          <i class="fa-solid fa-user-graduate"></i>
+          <h4>Experienced Tutor</h4>
+          <p>Years of teaching HSC students with proven strategies.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="160">
+          <i class="fa-solid fa-book-open"></i>
+          <h4>Comprehensive Notes</h4>
+          <p>Clear, exam-oriented notes and solved examples.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="180">
+          <i class="fa-solid fa-star"></i>
+          <h4>High Success Rate</h4>
+          <p>Consistent A+ results for many students.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials container" data-aos="fade-up" data-aos-delay="120">
+      <h3>Student Testimonials</h3>
+      <div class="testi-grid">
+        <blockquote class="testi" data-aos="fade-right">
+          <p>“Sir explains complex topics so simply — I got A+ in HSC!”</p>
+          <cite>— Student A</cite>
+        </blockquote>
+        <blockquote class="testi" data-aos="fade-left">
+          <p>“Mock tests and feedback were game-changers for my exams.”</p>
+          <cite>— Student B</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta container" data-aos="zoom-in" data-aos-delay="140">
+      <h3>Ready to Improve Your Grades?</h3>
+      <a href="contact.html" class="btn large">Get Started</a>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="images/logo.png" alt="MHR Logo" class="logo-sm">
+        <p>© <span id="year"></span> MHR Chemistry Academy</p>
+      </div>
+      <div class="footer-right">
+        <a href="#" class="social"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" class="social"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="social"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    // Initialize AOS animations
+    AOS.init({ once: true, duration: 700 });
+    // set copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+   </section>
+<section id="about">
+     <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="MHR Logo" class="logo">
+        <div class="brand-text">
+          <h1>MHR Chemistry Academy</h1>
+          <small>HSC • Coaching • Online Courses</small>
+        </div>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="about container" data-aos="fade-up">
+      <div class="about-grid">
+        <!-- Replace images/my-photo.jpg with your photo -->
+        <div class="about-photo" data-aos="fade-right"><img src="images/my-photo.jpg" alt="MHR Photo"></div>
+
+        <div class="about-body" data-aos="fade-left">
+          <h2>About Me — Mazedul Hasan Rahul</h2>
+          <p>I graduated in Chemistry and created MHR Chemistry Academy to help HSC students succeed. My classes focus on concept clarity, problem-solving technique, and exam strategy.</p>
+
+          <h3>Skills</h3>
+          <div class="skills">
+            <div class="skill">
+              <div class="skill-title">Organic Chemistry</div>
+              <div class="skill-bar"><span style="width:92%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-title">Teaching Chemistry</div>
+              <div class="skill-bar"><span style="width:95%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-title">Exam Strategy</div>
+              <div class="skill-bar"><span style="width:88%"></span></div>
+            </div>
+          </div>
+
+          <h3>Achievements</h3>
+          <ul class="achievements">
+            <li>✔ BSc in Chemistry</li>
+            <li>✔ 500+ students guided (offline & online)</li>
+            <li>✔ Active YouTube channel: MHR Chemistry Academy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Small gallery -->
+    <section class="gallery container" data-aos="fade-up">
+      <h3>Class Gallery</h3>
+      <div class="gallery-grid">
+        <img src="images/courses/course1.jpg" alt="">
+        <img src="images/courses/course2.jpg" alt="">
+        <img src="images/courses/course3.jpg" alt="">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="images/logo.png" alt="MHR Logo" class="logo-sm">
+        <p>© <span id="year2"></span> MHR Chemistry Academy</p>
+      </div>
+      <div class="footer-right">
+        <a href="#" class="social"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" class="social"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/script.js"></script>
+  <script> AOS.init({ once:true, duration:700 }); document.getElementById('year2').textContent = new Date().getFullYear(); </script>
+</section>
+<section id="courses">
+    <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.png" alt="MHR Logo" class="logo"><div class="brand-text"><h1>MHR Chemistry Academy</h1></div></a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav" id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="courses.html" class="active">Courses</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="courses container" data-aos="fade-up">
+      <h2>Courses I Offer</h2>
+      <p class="muted">Click any course to view details or contact to enroll.</p>
+
+      <div class="course-grid">
+        <article class="course" data-aos="fade-up" data-aos-delay="100">
+          <img src="images/courses/course1.jpg" alt="HSC Chemistry 1st">
+          <div class="course-body">
+            <h3>HSC Chemistry — 1st Paper</h3>
+            <p>Complete theory, solved examples, and MCQ practice.</p>
+            <div class="course-meta"><span>60 hours</span><span>৳ 8,000</span></div>
+            <a href="contact.html" class="btn small">Enroll</a>
+          </div>
+        </article>
+
+        <article class="course" data-aos="fade-up" data-aos-delay="140">
+          <img src="images/courses/course2.jpg" alt="Organic Intensive">
+          <div class="course-body">
+            <h3>Organic Chemistry Intensive</h3>
+            <p>Mechanisms, reaction pathways, and answer-writing practice.</p>
+            <div class="course-meta"><span>30 hours</span><span>৳ 4,000</span></div>
+            <a href="contact.html" class="btn small">Enroll</a>
+          </div>
+        </article>
+
+        <article class="course" data-aos="fade-up" data-aos-delay="180">
+          <img src="images/courses/course3.jpg" alt="Biology">
+          <div class="course-body">
+            <h3>Biology for HSC</h3>
+            <p>Concept-driven lessons with diagrams and model answers.</p>
+            <div class="course-meta"><span>40 hours</span><span>৳ 5,000</span></div>
+            <a href="contact.html" class="btn small">Enroll</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits container" data-aos="fade-up" data-aos-delay="120">
+      <h3>What You Get</h3>
+      <ul class="benefit-list">
+        <li><i class="fa-solid fa-check"></i> Lesson notes and solution sheets</li>
+        <li><i class="fa-solid fa-check"></i> Mock tests & personalized feedback</li>
+        <li><i class="fa-solid fa-check"></i> Recorded sessions for revision</li>
+      </ul>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq container" data-aos="fade-up" data-aos-delay="140">
+      <h3>Frequently Asked Questions</h3>
+      <details class="faq-item"><summary>Are classes online or offline?</summary><p>Both. You can join live online sessions or attend offline (Dhaka) classes when open.</p></details>
+      <details class="faq-item"><summary>Do you provide notes?</summary><p>Yes — detailed digital notes and model answers are provided.</p></details>
+      <details class="faq-item"><summary>Do you offer recordings?</summary><p>Yes — recorded lessons are available for enrolled students.</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><div class="footer-left"><img src="images/logo.png" alt="logo" class="logo-sm"><p>© <span id="year3"></span> MHR Chemistry Academy</p></div></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/script.js"></script>
+  <script> AOS.init({ once:true, duration:700 }); document.getElementById('year3').textContent = new Date().getFullYear(); </script>
+</section>
+<section id="contact">
+     <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.png" alt="logo" class="logo"><div class="brand-text"><h1>MHR Chemistry Academy</h1></div></a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav" id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="courses.html">Courses</a></li><li><a href="contact.html" class="active">Contact</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact container" data-aos="fade-up">
+      <h2>Contact & Booking</h2>
+
+      <!-- Contact form: for production use a service (Formspree) or backend -->
+      <form class="contact-form" onsubmit="alert('Thanks — this demo form won\\'t send email. Use Formspree or a backend to handle submissions.'); return false;">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <input type="text" placeholder="Phone (WhatsApp)" required>
+        <textarea placeholder="Message / Course interested in" rows="5" required></textarea>
+        <button class="btn">Send Message</button>
+      </form>
+
+      <div class="contact-info" data-aos="fade-left">
+        <h3>Or reach me directly</h3>
+        <p><i class="fa-solid fa-phone"></i> +8801319722155</p>
+        <p><i class="fa-solid fa-envelope"></i> hasanmazedul1@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Dhanmondi, Dhaka, Bangladesh</p>
+      </div>
+
+      <!-- Google Map embed: replace src with your embed code from Google Maps (Share -> Embed map) -->
+      <div class="map" data-aos="fade-up" data-aos-delay="120">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.1111111111!2d90.XXXXXX!3d23.XXXXXX!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755cxxxxxxx%3A0xabcdef!2sKalabagan%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v0000000000000"
+          width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><div class="footer-left"><img src="images/logo.png" alt="logo" class="logo-sm"><p>© <span id="year4"></span> MHR Chemistry Academy</p></div></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/script.js"></script>
+  <script> AOS.init({ once:true, duration:700 }); document.getElementById('year4').textContent = new Date().getFullYear(); </script>
+</section>
+ 
+
+
+</body>
+</html>
