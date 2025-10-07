@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Courses — MHR Chemistry Academy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.png" alt="MHR Logo" class="logo"><div class="brand-text"><h1>MHR Chemistry Academy</h1></div></a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav" id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="courses.html" class="active">Courses</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="courses container" data-aos="fade-up">
+      <h2>Courses I Offer</h2>
+      <p class="muted">Click any course to view details or contact to enroll.</p>
+
+      <div class="course-grid">
+        <article class="course" data-aos="fade-up" data-aos-delay="100">
+          <img src="images/courses/course1.jpg" alt="HSC Chemistry 1st">
+          <div class="course-body">
+            <h3>HSC Chemistry — 1st Paper</h3>
+            <p>Complete theory, solved examples, and MCQ practice.</p>
+            <div class="course-meta"><span>60 hours</span><span>৳ 8,000</span></div>
+            <a href="contact.html" class="btn small">Enroll</a>
+          </div>
+        </article>
+
+        <article class="course" data-aos="fade-up" data-aos-delay="140">
+          <img src="images/courses/course2.jpg" alt="Organic Intensive">
+          <div class="course-body">
+            <h3>Organic Chemistry Intensive</h3>
+            <p>Mechanisms, reaction pathways, and answer-writing practice.</p>
+            <div class="course-meta"><span>30 hours</span><span>৳ 4,000</span></div>
+            <a href="contact.html" class="btn small">Enroll</a>
+          </div>
+        </article>
+
+        <article class="course" data-aos="fade-up" data-aos-delay="180">
+          <img src="images/courses/course3.jpg" alt="Biology">
+          <div class="course-body">
+            <h3>Biology for HSC</h3>
+            <p>Concept-driven lessons with diagrams and model answers.</p>
+            <div class="course-meta"><span>40 hours</span><span>৳ 5,000</span></div>
+            <a href="contact.html" class="btn small">Enroll</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits container" data-aos="fade-up" data-aos-delay="120">
+      <h3>What You Get</h3>
+      <ul class="benefit-list">
+        <li><i class="fa-solid fa-check"></i> Lesson notes and solution sheets</li>
+        <li><i class="fa-solid fa-check"></i> Mock tests & personalized feedback</li>
+        <li><i class="fa-solid fa-check"></i> Recorded sessions for revision</li>
+      </ul>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq container" data-aos="fade-up" data-aos-delay="140">
+      <h3>Frequently Asked Questions</h3>
+      <details class="faq-item"><summary>Are classes online or offline?</summary><p>Both. You can join live online sessions or attend offline (Dhaka) classes when open.</p></details>
+      <details class="faq-item"><summary>Do you provide notes?</summary><p>Yes — detailed digital notes and model answers are provided.</p></details>
+      <details class="faq-item"><summary>Do you offer recordings?</summary><p>Yes — recorded lessons are available for enrolled students.</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><div class="footer-left"><img src="images/logo.png" alt="logo" class="logo-sm"><p>© <span id="year3"></span> MHR Chemistry Academy</p></div></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/script.js"></script>
+  <script> AOS.init({ once:true, duration:700 }); document.getElementById('year3').textContent = new Date().getFullYear(); </script>
+</body>
+</html>
